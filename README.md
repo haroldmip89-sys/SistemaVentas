@@ -1,73 +1,40 @@
-# React + TypeScript + Vite
+💻 SistemaVentas Frontend - React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Esta es la interfaz de usuario del Sistema de Ventas. Una aplicación moderna, rápida y responsiva construida con React y Vite, enfocada en ofrecer una experiencia fluida para la gestión comercial.
+🛠️ Stack Tecnológico
 
-Currently, two official plugins are available:
+    Framework: React 18 (Vite)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+    Lenguaje: TypeScript
 
-## React Compiler
+    Gestión de Estado: React Context API (para el carrito de compras y persistencia)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+    Estilos: Tailwind CSS
 
-## Expanding the ESLint configuration
+    Iconos: Lucide React / FontAwesome
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+    Cliente HTTP: Axios / Fetch API
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+🌟 Características Principales
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+    Dashboard de Ventas: Visualización clara de productos y categorías.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+    Carrito de Compras Progresivo: Implementado con CartContext, permitiendo agregar productos, ajustar cantidades y persistir la información en localStorage.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+    Historial de ventas: Interfaz dedicada para la visualización y reenvío de comprobantes emitidos.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+    Diseño Responsivo: Adaptado para funcionar correctamente en tablets y computadoras de escritorio.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+    Validación de Formularios: Control de entradas para asegurar que la información enviada a la API sea correcta.
+
+📁 Estructura del Proyecto
+
+    /src/context: Contiene el CartContext y otros proveedores de estado global.
+
+    /src/components: Componentes reutilizables (Botones, Cards, Modales).
+
+    /src/pages: Vistas principales (Ventas, Historial, Usuarios).
+
+    /src/services: Módulos para la comunicación con la API de C#.
+
+    /src/hooks: Hooks personalizados para lógica compartida.
