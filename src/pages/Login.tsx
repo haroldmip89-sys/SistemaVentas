@@ -101,7 +101,7 @@ export function Login() {
                                     <input
                                         type="email"
                                         className="w-full rounded-xl border border-gray-200 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent transition-all"
-                                        placeholder="correo@ejemplo.com"
+                                        placeholder="admin@sistema.com"
                                         value={email}
                                         onChange={(e) => setEmail(e.target.value)}
                                         required
@@ -126,7 +126,7 @@ export function Login() {
                                 {/* Botón */}
                                 <button
                                     type="submit"
-                                    className="w-full bg-violet-600 hover:bg-violet-700 text-white font-bold py-3 rounded-xl shadow-lg shadow-violet-200 transition duration-300 transform hover:-translate-y-0.5 active:scale-95"
+                                    className="w-full flex items-center justify-center bg-violet-600 hover:bg-violet-700 text-white font-bold py-3 rounded-xl shadow-lg shadow-violet-200 transition duration-300 transform hover:-translate-y-0.5 active:scale-95"
                                     disabled={loading}
                                 >
                                     {loading ? (
