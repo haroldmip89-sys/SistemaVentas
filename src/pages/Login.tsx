@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { useNavigate, Link } from "react-router-dom";
+import { useNavigate} from "react-router-dom";
 import forza from '../assets/forza.jpg';
 import forza1 from '../assets/forza1.jpg';
 import mario from '../assets/mario.jpg';
@@ -78,20 +78,20 @@ export function Login() {
                                     <img
                                         src={imagen}
                                         alt="imagen"
-                                        className="w-24 sm:w-32 rounded-full object-cover"
+                                        className="w-24 rounded-full object-cover"
                                     />
                                 </div>
                             </div>
                         </div>
                         {/* Header del Formulario */}
-                        <div className="text-center mb-10">
+                        <div className="text-center mb-8">
                             <h1 className="text-3xl font-bold text-gray-900 mb-2">
                                 Bienvenido de nuevo
                             </h1>
                             <p className="text-gray-500">Por favor, ingresa tus credenciales</p>
                         </div>
 
-                        <div className="bg-white rounded-2xl shadow-xl p-8 border border-gray-100">
+                        <div className="bg-white rounded-2xl shadow-xl py-6 px-8 border border-gray-100">
                             <form onSubmit={handleLogin} className="space-y-6">
                                 {/* Email */}
                                 <div>
@@ -137,10 +137,21 @@ export function Login() {
                                 </button>
                             </form>
 
-                            <div className="mt-8 text-center">
-                                <Link to="/" className="text-sm text-violet-600 font-medium hover:text-violet-800 transition-colors">
-                                    ← Volver al inicio
-                                </Link>
+                            <div className="mt-5 ">
+                                <p className="text-sm text-gray-600 ">
+                                    <ol className="list-disc list-inside">
+                                        <li>
+                                            <strong>Admin:</strong> admin@sistema.com / 123
+                                        </li>
+                                        <li>
+                                            <strong>Inventario:</strong> inventario@sistema.com / 123
+                                        </li>
+                                        <li>
+                                            <strong>Ventas:</strong> ventas@sistema.com / 123
+                                        </li>
+                                    </ol>
+                                    
+                                </p>
                             </div>
                         </div>
 
